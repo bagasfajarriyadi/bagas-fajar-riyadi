@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Gunung Merbabu</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .banner {
+            background: url(gunung\ merbabu.jpg) center/cover no-repeat;
+            color: black;
+            padding: 100px;
+            text-align: center;
+        }
+
+        #jam {
+            margin-top: 10px;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            background: #2e7d32;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background: #1b5e20;
+        }
+
+        .content, .gallery {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 250px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="banner">
+    <h1>Gunung Merbabu</h1>
+    <p>Pesona Alam Jawa Tengah</p>
+    <div id="jam"></div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<section id="beranda" class="content">
+    <h2>Selamat Datang</h2>
+    <p>
+        Gunung Merbabu adalah salah satu gunung terindah di Jawa Tengah
+        dengan pemandangan savana luas dan jalur pendakian yang menantang.
+    </p>
+</section>
+
+<section id="profil" class="content">
+    <h2>Profil Gunung Merbabu</h2>
+    <p>
+        Gunung Merbabu memiliki ketinggian 3.145 mdpl dan berada di Kabupaten
+        Magelang, Boyolali, dan Semarang.
+    </p>
+</section>
+
+<section id="galeri" class="gallery">
+    <h2>Galeri</h2>
+    <img src="gunung merbabu JPEG.jpg">
+    <img src="gunungmerbabu2.jpg">
+    <img src="gunungmerbabu3.jpg">
+</section>
+
+<section id="kontak" class="content">
+    <h2>Form Kontak</h2>
+    <form>
+        <label>Nama</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Pesan</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Bagas fajar riyadi |251011700216 | sifp004</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function tampilJam() {
+        const waktu = new Date();
+        const jam = String(waktu.getHours()).padStart(2, '0');
+        const menit = String(waktu.getMinutes()).padStart(2, '0');
+        const detik = String(waktu.getSeconds()).padStart(2, '0');
+
+        document.getElementById("jam").innerHTML =
+            jam + ":" + menit + ":" + detik;
+    }
+
+    setInterval(tampilJam, 1000);
+    tampilJam();
+</script>
+
+</body>
+</html>
